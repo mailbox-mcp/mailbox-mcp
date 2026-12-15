@@ -54,7 +54,7 @@ The same server URL works in every MCP client that supports remote servers with 
 
 **Teams.** Shared mailboxes can be claimed, released and assigned between people, and a draft can be held for someone else's approval before it is sent.
 
-A fully connected Microsoft 365 mailbox gets up to 69 tools. Calendar and contact tools appear only on a mailbox whose calendar or address book is connected. Every tool is listed at https://mailbox-mcp.com/tools/
+Which tools your AI sees depends on what the mailbox has connected: calendar and contact tools appear only on a mailbox whose calendar or address book is connected, and team tools only on an account with Team access. Every tool is listed at https://mailbox-mcp.com/tools/
 
 ## You stay in control
 
