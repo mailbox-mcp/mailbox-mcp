@@ -1,6 +1,6 @@
 # Mailbox MCP
 
-**Give your AI access to the mailbox you already own.** Mailbox MCP is a hosted remote MCP server that connects Copilot in VS Code, Claude, ChatGPT, Cursor and any other MCP client to your real email, calendar and contacts. It works with Microsoft 365, Outlook.com and Hotmail, Gmail and Google Workspace, iCloud Mail, Yahoo Mail and any IMAP mailbox on your own domain.
+**Give your AI access to the mailbox you already own.** Mailbox MCP is a hosted remote MCP server that connects Copilot in VS Code, Claude, ChatGPT, Cursor and any other MCP client to your real email, calendar and contacts. It works with Microsoft 365, Microsoft Exchange servers, Outlook.com and Hotmail, Gmail and Google Workspace, iCloud Mail, Yahoo Mail and any IMAP mailbox on your own domain.
 
 Nothing is migrated and no copy of your mail is kept. Your AI works on the mailbox itself, and the mailbox looks exactly as if you had done the work yourself in Outlook or webmail: reading never marks a message as read, a sent message is filed in Sent once, a delete goes to Trash, and a draft lands in Drafts where your own mail program can open and edit it.
 
@@ -48,9 +48,9 @@ The same server URL works in every MCP client that supports remote servers with 
 
 **Email.** Catch up on what came in, see who is waiting on a reply and which of your own emails nobody has answered, search across folders, and read a message or a whole thread. It can also send, reply and forward as you or any of your aliases. Drafts are saved as properly threaded replies for you to check first. It files, flags, archives and reports junk, and opens attachments: PDF, Word and spreadsheet files are read as text, and photos as pictures. After a send, it can check whether a message bounced or was opened.
 
-**Calendar.** Read and search events, check free/busy, find meeting times, book and move your own time, invite people, answer or decline invitations, propose a new time, and set the out-of-office reply. Works with Microsoft 365 and Google calendars, and any CalDAV calendar.
+**Calendar.** Read and search events, check free/busy, find meeting times, book and move your own time, invite people, answer or decline invitations, propose a new time, and set the out-of-office reply. Works with Microsoft 365, Microsoft Exchange and Google calendars, and any CalDAV calendar.
 
-**Contacts.** Find a contact, open a full card, and create, update or delete contacts. Works with Outlook contacts on Microsoft 365 and any CardDAV address book.
+**Contacts.** Find a contact, open a full card, and create, update or delete contacts. Works with Outlook contacts on Microsoft 365 and Microsoft Exchange, and any CardDAV address book.
 
 **Teams.** Shared mailboxes can be claimed, released and assigned between people, and a draft can be held for someone else's approval before it is sent.
 
